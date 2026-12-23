@@ -1,0 +1,25 @@
+body{
+background-color: lightgrey;
+}
+
+.cards{
+	display: flex;
+	justify-content: space-between;
+	width: 300px;
+   border: 15px solid green;
+   padding: 50px;
+   margin: 20px;
+
+	background-color: white;
+}
+
+h1{
+	text-decoration: underline;
+	text-decoration-color: green;
+}
+
+.flex-container {
+  display: flex;
+  height: 200px;
+  align-items: flex-start;
+}
